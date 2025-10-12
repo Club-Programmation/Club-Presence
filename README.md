@@ -1,7 +1,7 @@
 # Club Presence
 
 A website to display informations about the Clubs in the LIEP. <br />
-A Pronote (calendar and presence function) for Club, display schedule and which members is present.
+A Pronote (calendar and attendance function) for Club, display schedule and which members is present.
 
 ## Recommended IDE Setup
 
